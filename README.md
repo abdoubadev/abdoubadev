@@ -19,7 +19,7 @@
 | Projet | Compétences |
 | --- | --- |
 | [Finance Lab](https://github.com/abdoubadev/finance-lab) | Audit et sécurisation d'une API REST, Python, MariaDB, validation des correctifs |
-| [Client financier Python](https://github.com/abdoubadev/client-financier-python) | FastAPI, développement backend, SQL, tests unitaires |
+| [Client financier](https://github.com/abdoubadev/client-financier-python) | FastAPI, développement backend, SQL, tests unitaires |
 | [ParaBank — Automatisation QA](https://github.com/abdoubadev/parabank_project) | Python, Selenium, Behave, BDD et reporting |
 | [Portfolio QA](https://abdoubadev.github.io/portfolio-QA/) | Stratégie de tests, Jira/Xray, suivi des anomalies et qualification logicielle |
 
