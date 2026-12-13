@@ -2,7 +2,7 @@
 
 # 👋 Salut, moi c'est Abdou
 
-### Ingénieur télécoms devenu dev & apprenti hacker éthique 🛡️
+### Ingénieur Télécoms devenu Testeur logiciel automaticien & Analyste Cybersécurité 🛡️
 
 *J'ai passé 6 ans à écouter des antennes 4G/5G. Maintenant, j'écoute ce que les systèmes ont à dire… et je cherche ce qu'ils cachent.* 📡➡️🔐
 
@@ -94,19 +94,15 @@ $ echo $MISSION
 
 ## 🎯 Ce que je cherche
 
-Un poste en **cybersécurité** :
+Un poste en **test et validation logicielle** ou en **cybersécurité**, notamment dans les environnements industriels, l'aéronautique et le spatial :
 
+- 🧪 **Test logiciel & automatisation QA** : concevoir, automatiser et exécuter des tests, analyser les anomalies et contribuer à la qualité des logiciels.
 - 🛡️ **Analyste SOC** : surveiller, détecter et analyser les alertes. Mes années à traiter des alertes QoS et à analyser des logs et des KPI sont un bon point de départ.
 - 🔎 **Audit cybersécurité** : identifier les faiblesses, les qualifier (CWE, sévérité) et recommander des correctifs.
 
 Mon atout : je viens des **télécoms** (protocoles, réseaux, analyse de traces), avec un bagage de **développeur** et de **testeur** qui m'aide à comprendre comment les systèmes se construisent… et comment ils se cassent.
 
 > *« Un bon testeur casse le logiciel. Un bon pentester casse le système. Un bon analyste SOC voit venir l'attaque. »* 😄
-
-## 🔗 Me retrouver
-
-[![Portfolio QA](https://img.shields.io/badge/Portfolio_QA-voir_mes_projets-8A2BE2?style=for-the-badge&logo=githubpages&logoColor=white)](https://abdoubadev.github.io/portfolio-QA/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-me_contacter-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/VOTRE-PROFIL)
 
 <div align="center">
 
