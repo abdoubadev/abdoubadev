@@ -2,9 +2,9 @@
 
 # 👋 Salut, moi c'est Abdou
 
-### Ingénieur Télécoms devenu Testeur logiciel automaticien & Analyste Cybersécurité 🛡️
+### Ingénieur Télécoms devenu Testeur logiciel automaticien, associant qualité et sécurité logicielle 🛡️
 
-*J'ai passé plus de 6 ans à écouter des antennes 4G/5G. Maintenant, j'écoute ce que les systèmes ont à dire… et je cherche ce qu'ils cachent.* 📡➡️🔐
+J’ai passé plus de 6 ans à écouter des antennes 4G/5G. Aujourd’hui, je fais parler les logiciels… en testant leur fiabilité, en explorant leurs limites et en renforçant leur sécurité. 📡➡️✅🔐
 
 ![Cybersécurité](https://img.shields.io/badge/Cybers%C3%A9curit%C3%A9-en%20formation-red?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![QA](https://img.shields.io/badge/QA-Selenium%20%7C%20Python-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
