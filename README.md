@@ -6,9 +6,7 @@
 
 *J’ai passé plus de 6 ans à écouter des antennes 4G/5G. Aujourd’hui, je fais parler les logiciels… en testant leur fiabilité, en explorant leurs limites et en renforçant leur sécurité.* 📡 → 💻🛡️
 
-![QA](https://img.shields.io/badge/QA-Selenium%20%7C%20Python-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
-![Cybersécurité](https://img.shields.io/badge/Cybers%C3%A9curit%C3%A9-Audit%20%26%20s%C3%A9curisation-red?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Web](https://img.shields.io/badge/Dev%20Web-React%20%7C%20PHP%20%7C%20Laravel-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+<p align="center"><img alt="QA" src="https://img.shields.io/badge/QA-Selenium%20%7C%20Python-43B02A?style=for-the-badge&amp;logo=selenium&amp;logoColor=white" width="25%" /> <img alt="Cybersécurité" src="https://img.shields.io/badge/Cybers%C3%A9curit%C3%A9-Audit%20%26%20s%C3%A9curisation-red?style=for-the-badge&amp;logo=kalilinux&amp;logoColor=white" width="40%" /> <img alt="Web" src="https://img.shields.io/badge/Dev%20Web-React%20%7C%20PHP%20%7C%20Laravel-61DAFB?style=for-the-badge&amp;logo=react&amp;logoColor=black" width="33%" /></p>
 
 </div>
 
